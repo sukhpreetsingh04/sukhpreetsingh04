@@ -1,58 +1,52 @@
 # Hey there, I'm Sukhpreet Singh 👋
 
-### Aspiring Security Engineer | Interested in Applied Cryptography & Secure Systems
+### Aspiring Backend Engineer | Computer Science Undergraduate (2027)
 
-I'm a Computer Science student interested in cybersecurity, secure communication, and understanding how computer systems work under the hood.
+I'm a B.Tech Computer Science student focused on backend development, scalable server-side systems, and understanding how software works under the hood.
 
-My programming journey started with **C++**, where I developed an interest in programming fundamentals, object-oriented programming, and core computer science concepts. I also explored **native Android development using Kotlin and Jetpack Compose**, gaining hands-on experience in application development, state management, REST API integration, and software architecture.
+My programming journey started with **C++**, where I built a strong foundation in Data Structures, Algorithms, Object-Oriented Programming, and memory management. Alongside **Java** and **Python**, I have hands-on experience designing relational database schemas, building RESTful APIs, and implementing authentication flows.
 
-I'm currently exploring **Security Engineering and Applied Cryptography**, with a particular interest in encryption, decryption, key exchange, hashing, digital signatures, and secure communication protocols.
-
-I believe understanding how systems work is essential to understanding how to protect them.
+I'm currently focusing on backend architecture, database internals, and core computer science fundamentals while preparing for software engineering roles.
 
 ---
 
-## 🔐 What I'm Exploring
+## 🚀 What I'm Exploring
 
-- 🔑 **Applied Cryptography** — Learning encryption, decryption, public-key cryptography, hashing, and key exchange.
-- 🛡️ **Security Engineering** — Exploring system security, secure communication, authentication, and information security fundamentals.
-- 🌐 **Computer Networks** — Understanding network communication, protocols, and secure data transmission.
-- 💻 **C++ & Core CS** — Strengthening programming fundamentals, OOP, memory management, and problem-solving.
-- 📱 **Android Development** — Maintaining experience with Kotlin, Jetpack Compose, and application architecture.
+- ⚙️ **Backend Development** — Building RESTful APIs, authentication systems, and server-side applications with Python and Java.
+- 🗄️ **Databases & Storage** — Designing normalized relational schemas, writing optimized SQL queries, and managing data persistence.
+- 🌐 **Computer Networks & OS** — Understanding HTTP, network protocols, concurrency, and how operating systems manage resources.
+- 💻 **DSA & Core CS** — Solving algorithmic problems in C++ and strengthening OOP and system design fundamentals.
 
 ## 🧰 Technical Skills
 
 **Programming Languages**
+- Python
+- Java
 - C++
-- Kotlin
 
-**Android Development**
-- Android SDK
-- Jetpack Compose
-- Room Database
-- Retrofit
-- REST API Integration
+**Backend & Databases**
+- RESTful APIs
+- SQL & SQLite
+- Relational Database Design
+- Authentication & Authorization
+- Repository & DAO Patterns
 
-**Tools & Concepts**
+**Tools & Core CS**
 - Git & GitHub
-- Object-Oriented Programming
 - Data Structures & Algorithms
-- MVVM fundamentals
-- SQL fundamentals
+- Object-Oriented Programming (OOP)
+- DBMS & Operating Systems
+- Linux / CLI
 
 ## 🧪 Projects & Learning
 
-I use my repositories to turn concepts into practical implementations, understand technical decisions, and strengthen my engineering fundamentals.
+I use my repositories to turn computer science concepts into practical implementations, write clean modular code, and strengthen my engineering fundamentals.
 
-I'm particularly interested in building projects that help me understand secure communication, cryptographic mechanisms, and the internal working of computer systems.
-
-📌 **Explore my repositories** to follow what I'm building and learning.
+📌 **Explore my pinned repositories below** to see my work in database persistence, API integration, and application architecture.
 
 ## 🎯 My Goal
 
-To grow into a **Security Engineer** with a strong foundation in computer science and a deeper understanding of applied cryptography and secure systems.
-
-I want to build systems, understand their underlying mechanisms, and learn how to protect them.
+To grow into a **Backend & Software Engineer** capable of designing reliable, high-performance systems backed by strong algorithmic and computer science fundamentals.
 
 One concept, one project, and one problem at a time. 🌱
 
