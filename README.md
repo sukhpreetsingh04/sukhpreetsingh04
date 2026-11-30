@@ -1,6 +1,6 @@
 # Hey there, I'm Sukhpreet Singh 👋
 
-### Aspiring Backend Engineer | Computer Science Undergraduate (2027)
+### Aspiring Backend Engineer | Computer Science Undergraduate
 
 I'm a B.Tech Computer Science student focused on backend development, scalable server-side systems, and understanding how software works under the hood.
 
