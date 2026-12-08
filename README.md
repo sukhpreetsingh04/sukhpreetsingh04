@@ -20,34 +20,13 @@ I'm interested in understanding the engineering behind backend systems — from 
 
 ## 🧰 Technical Skills
 
-**Programming Languages**
-- Python
-- C++
-
-**Backend Development**
-- FastAPI
-- RESTful APIs
-- CRUD Operations
-- Client-Server Architecture
-
-**Databases**
-- PostgreSQL
-- SQL
-- SQLite
-- Relational Database Design
-
-**Tools & Technologies**
-- Git & GitHub
-- Postman
-- Linux / WSL
-- Python Virtual Environments
-
-**Computer Science Fundamentals**
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
+| Category | Technologies & Concepts |
+|---|---|
+| **Programming Languages** | Python, C++ |
+| **Backend Development** | FastAPI, RESTful APIs, CRUD Operations, Client-Server Architecture |
+| **Databases** | PostgreSQL, SQL, SQLite, Relational Database Design |
+| **Tools & Technologies** | Git, GitHub, Postman, Linux, WSL, Python Virtual Environments |
+| **Computer Science Fundamentals** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
 ## 🧪 Projects & Learning
 
