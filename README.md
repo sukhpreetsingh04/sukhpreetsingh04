@@ -2,51 +2,66 @@
 
 ### Aspiring Backend Engineer | Computer Science Undergraduate
 
-I'm a B.Tech Computer Science student focused on backend development, scalable server-side systems, and understanding how software works under the hood.
+I'm a B.Tech Computer Science student focused on **backend development, RESTful APIs, database management, and server-side engineering**.
 
-My programming journey started with **C++**, where I built a strong foundation in Data Structures, Algorithms, Object-Oriented Programming, and memory management. Alongside **Java** and **Python**, I have hands-on experience designing relational database schemas, building RESTful APIs, and implementing authentication flows.
+My programming journey started with **C++**, where I developed a foundation in Data Structures, Algorithms, Object-Oriented Programming, and problem-solving. I'm currently expanding my skills in **Python backend development**, working with FastAPI and PostgreSQL to understand how applications handle requests, process data, and maintain persistent storage.
 
-I'm currently focusing on backend architecture, database internals, and core computer science fundamentals while preparing for software engineering roles.
+I'm interested in understanding the engineering behind backend systems — from API design and database interactions to authentication, application architecture, and performance.
 
 ---
 
 ## 🚀 What I'm Exploring
 
-- ⚙️ **Backend Development** — Building RESTful APIs, authentication systems, and server-side applications with Python and Java.
-- 🗄️ **Databases & Storage** — Designing normalized relational schemas, writing optimized SQL queries, and managing data persistence.
-- 🌐 **Computer Networks & OS** — Understanding HTTP, network protocols, concurrency, and how operating systems manage resources.
-- 💻 **DSA & Core CS** — Solving algorithmic problems in C++ and strengthening OOP and system design fundamentals.
+- ⚙️ **Backend Development** — Building RESTful APIs and server-side applications using Python and FastAPI.
+- 🗄️ **Database Management** — Learning PostgreSQL, SQL queries, relational schema design, and data persistence.
+- 🔐 **Backend Architecture** — Exploring authentication, authorization, CRUD operations, and application structure.
+- 🌐 **Networking & Systems** — Understanding HTTP, client-server communication, concurrency, and operating systems.
+- 💻 **Problem Solving** — Practicing Data Structures and Algorithms using C++.
 
 ## 🧰 Technical Skills
 
 **Programming Languages**
 - Python
-- Java
 - C++
 
-**Backend & Databases**
+**Backend Development**
+- FastAPI
 - RESTful APIs
-- SQL & SQLite
-- Relational Database Design
-- Authentication & Authorization
-- Repository & DAO Patterns
+- CRUD Operations
+- Client-Server Architecture
 
-**Tools & Core CS**
+**Databases**
+- PostgreSQL
+- SQL
+- SQLite
+- Relational Database Design
+
+**Tools & Technologies**
 - Git & GitHub
+- Postman
+- Linux / WSL
+- Python Virtual Environments
+
+**Computer Science Fundamentals**
 - Data Structures & Algorithms
-- Object-Oriented Programming (OOP)
-- DBMS & Operating Systems
-- Linux / CLI
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
 
 ## 🧪 Projects & Learning
 
-I use my repositories to turn computer science concepts into practical implementations, write clean modular code, and strengthen my engineering fundamentals.
+I believe in learning backend engineering through practical implementation.
 
-📌 **Explore my pinned repositories below** to see my work in database persistence, API integration, and application architecture.
+My projects focus on applying programming concepts, building APIs, integrating databases, and understanding how different backend components work together.
+
+📌 **Explore my pinned repositories** to see my implementations and ongoing learning projects.
 
 ## 🎯 My Goal
 
-To grow into a **Backend & Software Engineer** capable of designing reliable, high-performance systems backed by strong algorithmic and computer science fundamentals.
+To become a **Backend Engineer** capable of designing and developing reliable, maintainable, and scalable server-side applications.
+
+I'm focusing on strengthening my programming fundamentals, understanding database systems, and developing a solid foundation in backend architecture.
 
 One concept, one project, and one problem at a time. 🌱
 
